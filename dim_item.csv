@@ -1,0 +1,25 @@
+sku_id,brand,sub_category,pack_size,package_type,base_ab_fob_cost,base_wholesaler_cost,base_walmart_retail_price
+AB-1001,Bud Light,Domestic Light,6,Can,5.66,6.68,10.48
+AB-1002,Bud Light,Domestic Light,12,Can,10.79,12.73,19.98
+AB-1003,Bud Light,Domestic Light,12,Bottle,11.33,13.37,20.98
+AB-1004,Bud Light,Domestic Light,24,Can,17.27,20.38,31.98
+AB-1005,Bud Light,Domestic Light,24,Bottle,18.35,21.65,33.98
+AB-1006,Bud Light,Domestic Light,30,Can,19.97,23.56,36.98
+AB-1007,Michelob ULTRA,Premium Light,6,Can,6.20,7.32,11.48
+AB-1008,Michelob ULTRA,Premium Light,12,Can,11.60,13.69,21.48
+AB-1009,Michelob ULTRA,Premium Light,12,Bottle,12.14,14.33,22.48
+AB-1010,Michelob ULTRA,Premium Light,24,Can,18.89,22.29,34.98
+AB-1011,Michelob ULTRA,Premium Light,24,Bottle,19.97,23.56,36.98
+AB-1012,Michelob ULTRA,Premium Light,30,Can,22.13,26.11,40.98
+AB-1013,Busch Light,Value Beer,6,Can,4.85,5.72,8.98
+AB-1014,Busch Light,Value Beer,12,Can,9.17,10.82,16.98
+AB-1015,Busch Light,Value Beer,12,Bottle,9.44,11.14,17.48
+AB-1016,Busch Light,Value Beer,24,Can,14.03,16.56,25.98
+AB-1017,Busch Light,Value Beer,24,Bottle,15.11,17.83,27.98
+AB-1018,Busch Light,Value Beer,30,Can,16.73,19.74,30.98
+AB-1019,Cutwater Spirits,RTD Cocktails,6,Can,10.07,11.88,17.98
+AB-1020,Cutwater Spirits,RTD Cocktails,6,Bottle,10.63,12.54,18.98
+AB-1021,Cutwater Spirits,RTD Cocktails,6,Can,11.19,13.20,19.98
+AB-1022,Cutwater Spirits,RTD Cocktails,6,Bottle,11.75,13.86,20.98
+AB-1023,Cutwater Spirits,RTD Cocktails,12,Can,19.03,22.46,33.98
+AB-1024,Cutwater Spirits,RTD Cocktails,12,Bottle,20.15,23.78,35.98

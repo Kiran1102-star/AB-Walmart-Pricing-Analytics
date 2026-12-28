@@ -1,0 +1,101 @@
+store_id,store_format,region,state,wholesaler_id
+1001,Supercenter,Southwest,TX,WS-07
+1002,Supercenter,Midwest,MO,WS-05
+1003,Supercenter,Midwest,IL,WS-05
+1004,Neighborhood Market,Southeast,FL,WS-03
+1005,Supercenter,Southeast,FL,WS-04
+1006,Supercenter,Southeast,FL,WS-03
+1007,Supercenter,South Central,OK,WS-01
+1008,Supercenter,Southwest,TX,WS-08
+1009,Supercenter,South Central,OK,WS-01
+1010,Neighborhood Market,South Central,AR,WS-01
+1011,Supercenter,South Central,AR,WS-01
+1012,Supercenter,Southeast,FL,WS-03
+1013,Supercenter,Midwest,MO,WS-05
+1014,Supercenter,Southeast,FL,WS-04
+1015,Supercenter,Southwest,TX,WS-08
+1016,Supercenter,South Central,OK,WS-01
+1017,Supercenter,Southwest,OK,WS-07
+1018,Supercenter,Southwest,TX,WS-07
+1019,Supercenter,South Central,OK,WS-01
+1020,Supercenter,Southeast,FL,WS-03
+1021,Supercenter,Midwest,MO,WS-06
+1022,Neighborhood Market,Southwest,OK,WS-07
+1023,Neighborhood Market,South Central,AR,WS-02
+1024,Supercenter,Southeast,FL,WS-04
+1025,Neighborhood Market,Midwest,IL,WS-06
+1026,Supercenter,South Central,TX,WS-01
+1027,Supercenter,Southeast,FL,WS-03
+1028,Supercenter,Southwest,TX,WS-08
+1029,Neighborhood Market,South Central,AR,WS-01
+1030,Supercenter,Midwest,MO,WS-06
+1031,Supercenter,South Central,OK,WS-01
+1032,Supercenter,Southeast,FL,WS-04
+1033,Supercenter,Southwest,OK,WS-07
+1034,Supercenter,South Central,TX,WS-02
+1035,Supercenter,Southwest,TX,WS-08
+1036,Supercenter,South Central,AR,WS-02
+1037,Supercenter,Midwest,IL,WS-05
+1038,Supercenter,Midwest,MO,WS-06
+1039,Supercenter,Southeast,FL,WS-03
+1040,Supercenter,South Central,TX,WS-02
+1041,Supercenter,Southeast,FL,WS-04
+1042,Neighborhood Market,Southeast,FL,WS-03
+1043,Supercenter,South Central,TX,WS-02
+1044,Neighborhood Market,Southwest,OK,WS-08
+1045,Supercenter,South Central,OK,WS-01
+1046,Supercenter,South Central,OK,WS-02
+1047,Supercenter,Southwest,OK,WS-08
+1048,Supercenter,South Central,TX,WS-01
+1049,Neighborhood Market,Midwest,IL,WS-05
+1050,Supercenter,South Central,OK,WS-01
+1051,Supercenter,South Central,OK,WS-01
+1052,Supercenter,South Central,OK,WS-01
+1053,Supercenter,South Central,OK,WS-01
+1054,Supercenter,Southeast,FL,WS-03
+1055,Neighborhood Market,South Central,OK,WS-01
+1056,Supercenter,Southwest,TX,WS-07
+1057,Neighborhood Market,South Central,TX,WS-02
+1058,Supercenter,Midwest,IL,WS-06
+1059,Supercenter,Southeast,FL,WS-04
+1060,Supercenter,Southwest,TX,WS-07
+1061,Neighborhood Market,Midwest,IL,WS-06
+1062,Supercenter,Southwest,OK,WS-08
+1063,Supercenter,Midwest,MO,WS-05
+1064,Supercenter,Southeast,FL,WS-04
+1065,Neighborhood Market,Midwest,IL,WS-06
+1066,Supercenter,Midwest,IL,WS-06
+1067,Neighborhood Market,Southeast,FL,WS-03
+1068,Neighborhood Market,Midwest,IL,WS-06
+1069,Supercenter,Midwest,IL,WS-06
+1070,Neighborhood Market,Southwest,OK,WS-07
+1071,Supercenter,Southwest,TX,WS-08
+1072,Supercenter,Southeast,FL,WS-04
+1073,Supercenter,Midwest,MO,WS-05
+1074,Supercenter,Southeast,FL,WS-04
+1075,Supercenter,Southwest,TX,WS-08
+1076,Supercenter,Midwest,IL,WS-06
+1077,Supercenter,Southwest,TX,WS-08
+1078,Supercenter,Southeast,FL,WS-04
+1079,Supercenter,Southwest,TX,WS-07
+1080,Supercenter,Midwest,IL,WS-06
+1081,Supercenter,Midwest,IL,WS-06
+1082,Supercenter,Southwest,OK,WS-08
+1083,Supercenter,Southeast,FL,WS-03
+1084,Supercenter,South Central,OK,WS-01
+1085,Supercenter,South Central,AR,WS-02
+1086,Supercenter,Midwest,MO,WS-06
+1087,Neighborhood Market,South Central,AR,WS-02
+1088,Supercenter,South Central,AR,WS-02
+1089,Supercenter,South Central,OK,WS-01
+1090,Supercenter,Southwest,OK,WS-08
+1091,Supercenter,Southwest,TX,WS-08
+1092,Supercenter,Midwest,MO,WS-05
+1093,Supercenter,Southwest,TX,WS-07
+1094,Supercenter,Southwest,OK,WS-08
+1095,Supercenter,South Central,AR,WS-02
+1096,Neighborhood Market,Midwest,IL,WS-06
+1097,Supercenter,Midwest,IL,WS-05
+1098,Supercenter,South Central,TX,WS-01
+1099,Supercenter,Southwest,TX,WS-08
+1100,Neighborhood Market,Midwest,MO,WS-05

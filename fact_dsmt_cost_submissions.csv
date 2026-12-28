@@ -1,0 +1,9 @@
+submission_id,sku_id,region,effective_week_start,old_wholesaler_cost,new_wholesaler_cost,recommended_walmart_retail_price,submission_status
+DSMT-0001,AB-1008,South Central,2025-09-08,13.69,14.19,22.23,Approved
+DSMT-0002,AB-1008,Southeast,2025-09-08,13.69,14.19,22.23,Approved
+DSMT-0003,AB-1008,Midwest,2025-09-08,13.69,14.19,22.23,Approved
+DSMT-0004,AB-1008,Southwest,2025-09-08,13.69,14.19,22.23,Approved
+DSMT-0005,AB-1009,South Central,2025-09-08,14.33,14.83,23.23,Approved
+DSMT-0006,AB-1009,Southeast,2025-09-08,14.33,14.83,23.23,Approved
+DSMT-0007,AB-1009,Midwest,2025-09-08,14.33,14.83,23.23,Approved
+DSMT-0008,AB-1009,Southwest,2025-09-08,14.33,14.83,23.23,Approved

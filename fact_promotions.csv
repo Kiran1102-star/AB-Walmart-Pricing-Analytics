@@ -1,0 +1,25 @@
+promo_id,sku_id,region,promo_type,promo_mechanic,start_week,end_week,ab_allowance_per_unit,expected_wholesaler_coop_per_unit
+PR-0001,AB-1004,South Central,Rollback,Rollback $24.98,20,28,1.00,0.40
+PR-0002,AB-1004,Southeast,Rollback,Rollback $24.98,20,28,1.00,0.40
+PR-0003,AB-1004,Midwest,Rollback,Rollback $24.98,20,28,1.00,0.40
+PR-0004,AB-1004,Southwest,Rollback,Rollback $24.98,20,28,1.00,0.40
+PR-0005,AB-1005,South Central,Rollback,Rollback $24.98,20,28,1.00,0.40
+PR-0006,AB-1005,Southeast,Rollback,Rollback $24.98,20,28,1.00,0.40
+PR-0007,AB-1005,Midwest,Rollback,Rollback $24.98,20,28,1.00,0.40
+PR-0008,AB-1005,Southwest,Rollback,Rollback $24.98,20,28,1.00,0.40
+PR-0009,AB-1002,South Central,Quantity Discount,Buy 2 for $38.00,21,21,0.80,0.32
+PR-0010,AB-1002,South Central,Quantity Discount,Buy 2 for $38.00,26,26,0.80,0.32
+PR-0011,AB-1002,Southeast,Quantity Discount,Buy 2 for $38.00,21,21,0.80,0.32
+PR-0012,AB-1002,Southeast,Quantity Discount,Buy 2 for $38.00,26,26,0.80,0.32
+PR-0013,AB-1002,Midwest,Quantity Discount,Buy 2 for $38.00,21,21,0.80,0.32
+PR-0014,AB-1002,Midwest,Quantity Discount,Buy 2 for $38.00,26,26,0.80,0.32
+PR-0015,AB-1002,Southwest,Quantity Discount,Buy 2 for $38.00,21,21,0.80,0.32
+PR-0016,AB-1002,Southwest,Quantity Discount,Buy 2 for $38.00,26,26,0.80,0.32
+PR-0017,AB-1003,South Central,Quantity Discount,Buy 2 for $38.00,21,21,0.80,0.32
+PR-0018,AB-1003,South Central,Quantity Discount,Buy 2 for $38.00,26,26,0.80,0.32
+PR-0019,AB-1003,Southeast,Quantity Discount,Buy 2 for $38.00,21,21,0.80,0.32
+PR-0020,AB-1003,Southeast,Quantity Discount,Buy 2 for $38.00,26,26,0.80,0.32
+PR-0021,AB-1003,Midwest,Quantity Discount,Buy 2 for $38.00,21,21,0.80,0.32
+PR-0022,AB-1003,Midwest,Quantity Discount,Buy 2 for $38.00,26,26,0.80,0.32
+PR-0023,AB-1003,Southwest,Quantity Discount,Buy 2 for $38.00,21,21,0.80,0.32
+PR-0024,AB-1003,Southwest,Quantity Discount,Buy 2 for $38.00,26,26,0.80,0.32

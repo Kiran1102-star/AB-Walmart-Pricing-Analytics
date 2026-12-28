@@ -1,0 +1,65 @@
+budget_id,quarter,brand,region,allocated_trade_budget_usd
+TB-0001,Q1,Bud Light,South Central,586500.00
+TB-0002,Q1,Bud Light,Southeast,561000.00
+TB-0003,Q1,Bud Light,Midwest,484500.00
+TB-0004,Q1,Bud Light,Southwest,459000.00
+TB-0005,Q1,Michelob ULTRA,South Central,488750.00
+TB-0006,Q1,Michelob ULTRA,Southeast,467500.00
+TB-0007,Q1,Michelob ULTRA,Midwest,403750.00
+TB-0008,Q1,Michelob ULTRA,Southwest,382500.00
+TB-0009,Q1,Busch Light,South Central,317687.50
+TB-0010,Q1,Busch Light,Southeast,303875.00
+TB-0011,Q1,Busch Light,Midwest,262437.50
+TB-0012,Q1,Busch Light,Southwest,248625.00
+TB-0013,Q1,Cutwater Spirits,South Central,219937.50
+TB-0014,Q1,Cutwater Spirits,Southeast,210375.00
+TB-0015,Q1,Cutwater Spirits,Midwest,181687.50
+TB-0016,Q1,Cutwater Spirits,Southwest,172125.00
+TB-0017,Q2,Bud Light,South Central,759000.00
+TB-0018,Q2,Bud Light,Southeast,726000.00
+TB-0019,Q2,Bud Light,Midwest,627000.00
+TB-0020,Q2,Bud Light,Southwest,594000.00
+TB-0021,Q2,Michelob ULTRA,South Central,632500.00
+TB-0022,Q2,Michelob ULTRA,Southeast,605000.00
+TB-0023,Q2,Michelob ULTRA,Midwest,522500.00
+TB-0024,Q2,Michelob ULTRA,Southwest,495000.00
+TB-0025,Q2,Busch Light,South Central,411125.00
+TB-0026,Q2,Busch Light,Southeast,393250.00
+TB-0027,Q2,Busch Light,Midwest,339625.00
+TB-0028,Q2,Busch Light,Southwest,321750.00
+TB-0029,Q2,Cutwater Spirits,South Central,284625.00
+TB-0030,Q2,Cutwater Spirits,Southeast,272250.00
+TB-0031,Q2,Cutwater Spirits,Midwest,235125.00
+TB-0032,Q2,Cutwater Spirits,Southwest,222750.00
+TB-0033,Q3,Bud Light,South Central,828000.00
+TB-0034,Q3,Bud Light,Southeast,792000.00
+TB-0035,Q3,Bud Light,Midwest,684000.00
+TB-0036,Q3,Bud Light,Southwest,648000.00
+TB-0037,Q3,Michelob ULTRA,South Central,690000.00
+TB-0038,Q3,Michelob ULTRA,Southeast,660000.00
+TB-0039,Q3,Michelob ULTRA,Midwest,570000.00
+TB-0040,Q3,Michelob ULTRA,Southwest,540000.00
+TB-0041,Q3,Busch Light,South Central,448500.00
+TB-0042,Q3,Busch Light,Southeast,429000.00
+TB-0043,Q3,Busch Light,Midwest,370500.00
+TB-0044,Q3,Busch Light,Southwest,351000.00
+TB-0045,Q3,Cutwater Spirits,South Central,310500.00
+TB-0046,Q3,Cutwater Spirits,Southeast,297000.00
+TB-0047,Q3,Cutwater Spirits,Midwest,256500.00
+TB-0048,Q3,Cutwater Spirits,Southwest,243000.00
+TB-0049,Q4,Bud Light,South Central,655500.00
+TB-0050,Q4,Bud Light,Southeast,627000.00
+TB-0051,Q4,Bud Light,Midwest,541500.00
+TB-0052,Q4,Bud Light,Southwest,513000.00
+TB-0053,Q4,Michelob ULTRA,South Central,546250.00
+TB-0054,Q4,Michelob ULTRA,Southeast,522500.00
+TB-0055,Q4,Michelob ULTRA,Midwest,451250.00
+TB-0056,Q4,Michelob ULTRA,Southwest,427500.00
+TB-0057,Q4,Busch Light,South Central,355062.50
+TB-0058,Q4,Busch Light,Southeast,339625.00
+TB-0059,Q4,Busch Light,Midwest,293312.50
+TB-0060,Q4,Busch Light,Southwest,277875.00
+TB-0061,Q4,Cutwater Spirits,South Central,245812.50
+TB-0062,Q4,Cutwater Spirits,Southeast,235125.00
+TB-0063,Q4,Cutwater Spirits,Midwest,203062.50
+TB-0064,Q4,Cutwater Spirits,Southwest,192375.00

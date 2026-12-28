@@ -1,0 +1,9 @@
+wholesaler_id,wholesaler_name,region,contracted_coop_promo_split_pct,agreed_wholesaler_markup_pct,equity_agreement_tier
+WS-01,Regional Beverage Distributors 01,South Central,0.40,0.18,Premier
+WS-02,Regional Beverage Distributors 02,South Central,0.40,0.19,Standard
+WS-03,Regional Beverage Distributors 03,Southeast,0.40,0.17,Premier
+WS-04,Regional Beverage Distributors 04,Southeast,0.40,0.20,Standard
+WS-05,Regional Beverage Distributors 05,Midwest,0.40,0.18,Premier
+WS-06,Regional Beverage Distributors 06,Midwest,0.40,0.19,Standard
+WS-07,Regional Beverage Distributors 07,Southwest,0.40,0.17,Premier
+WS-08,Regional Beverage Distributors 08,Southwest,0.40,0.20,Standard
